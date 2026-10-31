@@ -1,3 +1,18 @@
+Update Version 1.2.8.1
+	SLSS CANAnalyser:
+	- Add software based CAN bus analysis methods for bus load, frames/s, etc.
+	- Add *.BLF (binary logging files) support
+	- Add function to remove loaded database files (DBC, LDF)
+	- Bugfix: Fix GPIO and TCP/IP triggered recording issues on new logger concept
+
+	SLSS DataViewer:
+	- Add *.BLF (binary logging files) support
+	
+	SLSS HardwareSuite:
+	- Add flashport detection before starting hardware flash  
+
+------------------------------------------------------------------------------------------------------------	
+
 Update Version 1.2.8.0
 	SLSS CANAnalyser:
 	- Add standalone I/O pre-triggered log-buffer recording
@@ -19,7 +34,7 @@ Update Version 1.2.7.0
 	- Add SD card based bus data replay to SD card functions
 	- Add GPIO message and signal detection functions
 	- Add GPIO status message
-	- Add A2B and GPIO sd card logging
+	- Add A2B and GPIO SD card logging
 	- Improve update interval for incoming data
 	- Add new filter save structure but keep loading and saving older files possible
 	- Add bold font selection for byte highlighting
